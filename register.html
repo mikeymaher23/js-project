@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register - ECLIPSE JEWELRY</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo-link"><div class="logo">ECLIPSE <span>JEWELRY</span></div></a>
+    <div class="auth-buttons">
+      <button onclick="location.href='login.html'" class="login">Login</button>
+      <button class="register active">Register</button>
+    </div>
+  </header>
+  <div class="auth-container">
+    <h2>Register</h2>
+    <input type="text" id="firstName" class="auth-input" placeholder="First Name">
+    <input type="text" id="lastName" class="auth-input" placeholder="Last Name">
+    <input type="text" id="username" class="auth-input" placeholder="Username">
+    <input type="email" id="email" class="auth-input" placeholder="Email">
+    <input type="password" id="password" class="auth-input" placeholder="Password">
+    <button onclick="register()" class="auth-button register-button">Register</button>
+    <div class="auth-link">
+      Already have an account? <a href="login.html">Login</a>
+    </div>
+  </div>
+  <script src="javaScript/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ECLIPSE JEWELRY</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="header">
+    <a href="index.html" class="logo-link"><div class="logo">ECLIPSE <span>JEWELRY</span></div></a>
+    <div class="auth-buttons" id="authButtons">
+      <!-- Dynamically updated by script.js -->
+    </div>
+  </header>
+  <main>
+    <div class="filters">
+      <select id="searchType">
+        <option value="product">Search by Product Name</option>
+        <option value="category">Search by Category</option>
+      </select>
+      <select id="productFilter">
+        <option value="">All Products</option>
+        <!-- <option value="Golden Watch">Golden Watch</option>
+        <option value="Silver necklace">Silver necklace</option>
+        <option value="Golden Earrings">Golden Earrings</option> -->
+        <!-- Add more options for new products if needed -->
+      </select>
+      <select id="categoryFilter" style="display: none;">
+        <option value="">All Categories</option>
+        <option value="Watches">Watches</option>
+        <option value="Necklace">Necklace</option>
+        <option value="Earrings">Earrings</option>
+      </select>
+      <input type="text" id="searchInput" placeholder="Search...">
+      <button onclick="filterProducts()">Search</button>
+    </div>
+    <div class="products" id="products">
+      <!-- Products will be rendered here by JS -->
+    </div>
+  </main>
+  <div id="cartDropdown" class="cart-dropdown" style="display: none;">
+    <!-- Cart items rendered here -->
+  </div>
+  <script src="javaScript/script.js"></script>
+</body>
+</html>

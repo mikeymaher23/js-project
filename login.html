@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - ECLIPSE JEWELRY</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo-link"><div class="logo">ECLIPSE <span>JEWELRY</span></div></a>
+    <div class="auth-buttons">
+      <button class="login active">Login</button>
+      <button onclick="location.href='register.html'" class="register">Register</button>
+    </div>
+  </header>
+  <div class="auth-container">
+    <h2>Login</h2>
+    <input type="text" id="username" class="auth-input" placeholder="Username">
+    <input type="password" id="password" class="auth-input" placeholder="Password">
+    <button onclick="login()" class="auth-button login-button">Login</button>
+    <div class="auth-link">
+      Don't have an account? <a href="register.html">Register</a>
+    </div>
+  </div>
+  <script src="javaScript/auth.js"></script>
+</body>
+</html>
